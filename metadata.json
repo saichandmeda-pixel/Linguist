@@ -1,0 +1,5 @@
+{
+  "name": "Linguist: AI Subtitle Studio",
+  "description": "AI-powered video subtitle generator and editor with support for Hindi to Telugu/Kannada translation and hardcoded subtitle export.",
+  "requestFramePermissions": []
+}
